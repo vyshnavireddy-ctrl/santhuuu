@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffdcf0"/>
+      <stop offset="50%" stop-color="#e5d7ff"/>
+      <stop offset="100%" stop-color="#d2f0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg5)"/>
+  <path d="M80 235 A120 120 0 0 1 320 235" fill="none" stroke="#ff94c8" stroke-width="20" stroke-linecap="round"/>
+  <path d="M104 235 A96 96 0 0 1 296 235" fill="none" stroke="#ffd885" stroke-width="18" stroke-linecap="round"/>
+  <path d="M128 235 A72 72 0 0 1 272 235" fill="none" stroke="#bda8ff" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="98" cy="245" rx="48" ry="26" fill="#ffffff"/>
+  <ellipse cx="302" cy="245" rx="48" ry="26" fill="#ffffff"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#6f4f88">Rainbow Adventure</text>
+</svg>

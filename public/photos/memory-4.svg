@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffc5e1"/>
+      <stop offset="100%" stop-color="#ffe7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg4)"/>
+  <path d="M200 265 C135 220 110 175 110 142 C110 112 135 92 162 92 C182 92 195 104 200 116 C205 104 218 92 238 92 C265 92 290 112 290 142 C290 175 265 220 200 265 Z" fill="#ff84ba"/>
+  <path d="M200 245 C155 212 136 178 136 152 C136 132 152 118 170 118 C184 118 195 127 200 136 C205 127 216 118 230 118 C248 118 264 132 264 152 C264 178 245 212 200 245 Z" fill="#ffb8d9"/>
+  <circle cx="95" cy="95" r="14" fill="#fff" opacity="0.65"/>
+  <circle cx="310" cy="240" r="18" fill="#fff" opacity="0.6"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#8b426b">Sweetest Bestie Vibes</text>
+</svg>

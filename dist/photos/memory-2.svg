@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3d2ff"/>
+      <stop offset="100%" stop-color="#ffcae5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg2)"/>
+  <circle cx="200" cy="185" r="85" fill="#fff9fd" opacity="0.85"/>
+  <path d="M135 160 C115 110, 175 115, 195 165" fill="#c79dff" opacity="0.85"/>
+  <path d="M265 160 C285 110, 225 115, 205 165" fill="#ff94c4" opacity="0.85"/>
+  <path d="M145 190 C125 235, 175 245, 195 195" fill="#d9bcff" opacity="0.9"/>
+  <path d="M255 190 C275 235, 225 245, 205 195" fill="#ffb5d8" opacity="0.9"/>
+  <rect x="195" y="145" width="10" height="70" rx="5" fill="#6f4c85"/>
+  <circle cx="95" cy="90" r="8" fill="#fff"/>
+  <circle cx="320" cy="120" r="10" fill="#fff7b2"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#7a548e">Golden Butterfly Day</text>
+</svg>

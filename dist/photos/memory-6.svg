@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2d6ff"/>
+      <stop offset="100%" stop-color="#ffc9df"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg6)"/>
+  <rect x="115" y="180" width="170" height="90" rx="20" fill="#fff7fc"/>
+  <rect x="135" y="130" width="130" height="58" rx="16" fill="#ffb8d9"/>
+  <rect x="193" y="88" width="14" height="44" rx="7" fill="#b79cff"/>
+  <path d="M200 62 C210 75 210 88 200 92 C190 88 190 75 200 62 Z" fill="#ffdf70"/>
+  <circle cx="155" cy="220" r="8" fill="#ff8bc2"/>
+  <circle cx="200" cy="230" r="8" fill="#b79cff"/>
+  <circle cx="245" cy="220" r="8" fill="#ffd977"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#7a548e">Forever Birthday Glow</text>
+</svg>

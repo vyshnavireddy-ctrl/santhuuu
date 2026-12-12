@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd6eb"/>
+      <stop offset="100%" stop-color="#d8c7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg1)"/>
+  <circle cx="95" cy="95" r="46" fill="#fff6fb" opacity="0.7"/>
+  <circle cx="315" cy="85" r="28" fill="#ffe89c" opacity="0.8"/>
+  <rect x="130" y="145" width="140" height="145" rx="28" fill="#ffffff" opacity="0.92"/>
+  <path d="M160 145 Q200 105 240 145" fill="none" stroke="#ff98c8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="176" cy="208" r="10" fill="#6a4b7d"/>
+  <circle cx="224" cy="208" r="10" fill="#6a4b7d"/>
+  <path d="M188 232 Q200 245 212 232" fill="none" stroke="#ff6fa5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="158" cy="222" r="10" fill="#ffb8d9" opacity="0.75"/>
+  <circle cx="242" cy="222" r="10" fill="#ffb8d9" opacity="0.75"/>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#7a548e">Iced Coffee &amp; Giggles</text>
+</svg>
